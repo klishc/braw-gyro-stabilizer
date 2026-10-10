@@ -170,6 +170,7 @@ public:
         signalDone();
     }
 
+    void ReadAudioComplete(IBlackmagicRawJob*, HRESULT, IBlackmagicRawAudioBuffer*) override {}  // SDK ≥ Sep'26 added audio read
     void DecodeComplete(IBlackmagicRawJob*, HRESULT) override {}
     void ProcessComplete(IBlackmagicRawJob*, HRESULT, IBlackmagicRawProcessedImage*) override {}
     void TrimProgress(IBlackmagicRawJob*, float) override {}

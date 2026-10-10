@@ -25,9 +25,9 @@ resource 'PiPL' (16000) {
 
         AE_PiPL_Version { 2, 0 },
         AE_Effect_Spec_Version { PF_PLUG_IN_VERSION, PF_PLUG_IN_SUBVERS },
-        AE_Effect_Version { 557057 },               // 1.1.0 ((1<<19)|(1<<15)|1). Bumped on
-                                                    // every param-layout change so Premiere
-                                                    // re-registers the definitions.
+        AE_Effect_Version { 559105 },               // 1.1.1 ((1<<19)|(1<<15)|(1<<11)|1).
+                                                    // Bumped every release / param-layout
+                                                    // change so Premiere re-registers.
 
         AE_Effect_Info_Flags { 0 },
         // Must match PF_Cmd_GLOBAL_SETUP in PluginMain.cpp:

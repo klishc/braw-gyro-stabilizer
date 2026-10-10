@@ -70,7 +70,7 @@ static constexpr char kRenderPathDefault[]  = "Render: press Check";
 static constexpr char kCheckUpdateDefault[] = "Updates: press Check";
 // Plugin version, compared against the newest GitHub release tag by the update check.
 // Keep in sync with CMakeLists project(VERSION) / package.sh VERSION.
-static constexpr char kPluginVersionStr[]   = "1.1.0";
+static constexpr char kPluginVersionStr[]   = "1.1.1";
 // Smoothing slider (%) → Gaussian sigma in seconds. Square curve so the perceptually busy
 // low end is spread across the slider. Max sigma 1.25s at 100% — the old 5s top turned a
 // deliberate camera move into "shake" and demanded huge crops; the usable range in practice
